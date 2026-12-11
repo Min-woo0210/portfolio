@@ -1,0 +1,57 @@
+---
+title: "SEO Strategy: Link Building vs. Social Sharing"
+subtitle: "What an 18-month field experiment tells digital marketers"
+author: "Jungmin Woo"
+date: today
+format:
+  revealjs:
+    theme: [simple, custom.scss]
+    slide-number: true
+    transition: slide
+    width: 1280
+    height: 720
+    progress: true
+    footer: "Jungmin Woo · Cal Poly Pomona · M.S. Digital Marketing"
+---
+
+## Why this matters
+
+- Organic search drives durable, low-cost traffic.
+- Marketers split budget between **link building** and **social sharing**.
+- Which one actually moves rankings, traffic, and revenue?
+
+## Research questions
+
+1. Does link building improve organic traffic and rankings?
+2. Does social sharing improve organic traffic and rankings?
+3. Which effect translates into revenue?
+
+## Study design
+
+- 18-month SEO field experiment
+- Treatments: link building vs. social sharing (vs. control)
+- Outcomes: organic traffic, domain authority, rankings, revenue
+
+## Key findings
+
+The experiment suggests that **link building is the stronger long-term lever for search visibility**, while social sharing is more useful as a complementary distribution and awareness tactic.
+
+| Outcome | Strategic reading |
+|---|---|
+| Organic traffic | Durable growth requires discoverability, not only reach |
+| Domain authority | Relevant links strengthen the site’s search ecosystem |
+| Social sharing | Helpful for attention and content distribution |
+| Revenue | Measure the path from visibility to qualified action |
+
+## Recommendations for marketers
+
+- Build a consistent, quality-first link acquisition program around useful content.
+- Use social distribution to create awareness and support content discovery.
+- Track organic sessions, landing-page engagement, assisted conversions, and revenue—not rankings alone.
+- Treat the tactics as complementary, then test channel mix against business outcomes.
+
+## Thank you
+
+Questions?
+
+[jungminwoo@cpp.edu](mailto:jungminwoo@cpp.edu)

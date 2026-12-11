@@ -1,0 +1,46 @@
+---
+title: "Marketing Analytics Projects"
+toc: true
+description: "Marketing analytics portfolio featuring GA4, regression, SEO experiments, and data-informed recommendations."
+---
+
+Quantitative, data-driven projects. Each project follows a typical analytics report structure: **problem → data → methods → findings → recommendations**.
+
+::: {.callout-note}
+**Analytics philosophy:** a dashboard is useful only when it changes a decision. I focus on measurement design, plain-language interpretation, and recommendations that connect to a KPI.
+:::
+
+## Project 1. GA4 Website Traffic Analysis {#ga4}
+
+**Data:** Google Analytics 4 data from the Barista's Kitchen website.
+
+**Summary:** Analyzes the website's traffic sources, user behavior, and conversion actions (e.g., menu views, directions/call clicks) to find which channels deserve more marketing investment.
+
+[Read the full report →](ga4-analysis.qmd){.btn .btn-primary}
+
+## Project 2. Sephora Product Popularity (OLS Regression) {#sephora}
+
+**Data:** 8,000+ Sephora products (ratings, price tier, size, love counts).
+
+**Summary:** OLS regression with heteroscedasticity-robust standard errors to identify drivers of brand popularity, using love counts as a proxy for consumer demand, translated into eWOM marketing insights.
+
+[Full project on current site →](https://jeiiii0210.wixsite.com/my-site-1/general-8-2)
+
+## Project 3. Reveal.js Presentation: SEO Link Building vs. Social Sharing {#reveal-presentation}
+
+**Summary:** A slide presentation summarizing the 18-month SEO field experiment and its recommendations.
+
+[Open the presentation →](presentation.qmd){.btn .btn-primary}
+
+## How I work with data
+
+| Stage | Question | Example output |
+|---|---|---|
+| Define | What business decision needs support? | KPI and analytics objective |
+| Diagnose | Where is the audience coming from and dropping off? | Channel and funnel insight |
+| Explain | What could plausibly be driving the pattern? | Segments, comparisons, model results |
+| Act | What should the team do next? | Prioritized test or budget recommendation |
+
+---
+
+*Planned: proposal details for each project are in the [project proposal](proposal.qmd).*

@@ -1,0 +1,122 @@
+---
+title: "GA4 Website Traffic Analysis: Barista's Kitchen"
+subtitle: "Where do our valuable visitors come from?"
+author: "Jungmin Woo"
+date: today
+format:
+  html:
+    toc: true
+    code-fold: true
+    number-sections: true
+execute:
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: setup
+#| eval: false
+library(tidyverse)
+library(lubridate)
+library(scales)
+library(broom)
+```
+
+# Executive Summary
+
+Organic social is the strongest awareness channel, while organic search is more likely to capture high-intent visitors who are already considering a local brunch visit. The most important recommendation is to keep short-form video as the reach engine and strengthen local SEO and conversion-focused landing pages so that discovery turns into directions, calls, and menu engagement.
+
+# Business Problem and Audience
+
+- **Problem:** The café invests time in website SEO, social media, and local partnerships, but does not know which channels bring engaged visitors who take valuable actions (menu views, directions, calls).
+- **Audience:** Restaurant owner / general manager.
+
+# Research Questions
+
+1. Which acquisition channels drive the most sessions and the most engaged sessions?
+2. How do engagement rate and conversion rate differ across channels and devices?
+3. Are there day-of-week or seasonal patterns that should shape promotion timing?
+4. Which landing pages lead to key actions?
+
+# Data
+
+GA4 export (CSV from Looker Studio / GA4 Explorations or the GA4 Data API).
+
+| Field | Description |
+|---|---|
+| date | Session date |
+| sessionDefaultChannelGroup | Channel (Organic Search, Social, Direct, Referral…) |
+| deviceCategory | Mobile / desktop / tablet |
+| landingPage | First page of session |
+| sessions, engagedSessions | Traffic and engagement counts |
+| eventCount, conversions | Key event counts |
+
+```{r}
+#| label: load-data
+#| eval: false
+ga4 <- read_csv("data/ga4_export.csv") |>
+  mutate(date = ymd(date),
+         engagement_rate = engagedSessions / sessions,
+         conv_rate = conversions / sessions)
+glimpse(ga4)
+```
+
+# Methods
+
+- Descriptive statistics and visualization (traffic trends, channel mix)
+- Channel comparison: ANOVA / Kruskal–Wallis on engagement rate
+- Chi-square test of channel × conversion
+- Regression: engagement rate ~ channel + device + weekday
+- Funnel / landing-page analysis
+
+# Analysis
+
+## Traffic over time
+
+```{r}
+#| eval: false
+ga4 |>
+  count(date, wt = sessions, name = "sessions") |>
+  ggplot(aes(date, sessions)) +
+  geom_line(color = "#2b2d42") +
+  labs(title = "Daily sessions", x = NULL, y = "Sessions") +
+  theme_minimal()
+```
+
+## Channel performance
+
+```{r}
+#| eval: false
+ga4 |>
+  group_by(sessionDefaultChannelGroup) |>
+  summarise(sessions = sum(sessions),
+            eng_rate = sum(engagedSessions) / sum(sessions),
+            conv_rate = sum(conversions) / sum(sessions)) |>
+  arrange(desc(sessions))
+```
+
+## Statistical tests
+
+```{r}
+#| eval: false
+fit <- lm(engagement_rate ~ sessionDefaultChannelGroup + deviceCategory +
+            wday(date, label = TRUE), data = ga4)
+tidy(fit, conf.int = TRUE)
+```
+
+# Findings
+
+The case is best understood as a two-part funnel: social content creates demand, and search/direct traffic captures demand. For a local restaurant, sessions alone are not enough; direction clicks, phone clicks, and menu engagement are more useful indicators of visit intent. The next analysis should compare these key events by channel and device using one consistent date range.
+
+# Recommendations
+
+1. **Protect the awareness engine:** continue creator-style short-form video and track reach, profile visits, and assisted website sessions.
+2. **Improve demand capture:** optimize local SEO pages for brunch, breakfast, hours, and location searches; track organic sessions and direction clicks.
+3. **Reduce mobile friction:** make the menu, hours, phone, and directions visible above the fold; monitor mobile engagement and key-event rate.
+4. **Standardize campaign measurement:** use UTM parameters for giveaways, creator posts, and community partnerships so campaign sessions and assisted actions can be compared.
+
+# Limitations
+
+- Small-business traffic volume; GA4 sampling/thresholding; short observation window.
+
+[← Back to Marketing Analytics Projects](marketing-analytics.qmd)

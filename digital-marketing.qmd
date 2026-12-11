@@ -1,0 +1,62 @@
+---
+title: "Digital Marketing Projects"
+toc: true
+description: "Selected digital marketing projects covering brand strategy, content growth, email marketing, and SEO."
+---
+
+A collection of campaign-focused projects covering brand building, email, SEO, and social media.
+
+::: {.callout-note}
+**Audience:** hiring managers and marketing teams evaluating hands-on digital marketing, social media, CRM, and content strategy skills.
+:::
+
+## 1. Barista's Kitchen: Brand Development & Viral Social Media
+
+**Role:** Marketing Lead / Brand Development Consultant (Oct 2025 – Jun 2026)
+
+**Context.** A local brunch restaurant and café in Yorba Linda, CA needed stronger brand awareness and more foot traffic.
+
+**What I did**
+
+- Designed and launched the restaurant's official website with SEO best practices and GA4 integration.
+- Led a visual rebrand: menu layouts, promotional materials, and digital assets.
+- Built an organic, humor-driven POV short-form video strategy for target audiences.
+- Partnered with the Chamber of Commerce and local parent communities for offline outreach.
+- Ran promotions: *Early Bird Special* ($9 weekday breakfast to capture commuters) and a *Summer Kick-Off Giveaway*.
+
+**Results**
+
+| Metric | Result |
+|---|---|
+| Top organic short-form videos | 5.2M and 1.5M views |
+| Monthly account reach (Instagram dashboard) | 1.8M+ views |
+| Single best post engagement | 104K+ likes, thousands of shares/saves |
+
+**Why it worked.** The strongest creative combined a recognizable local situation with a low-friction emotional hook. I used native platform signals—not just views—to decide which formats and messages were worth repeating.
+
+<!-- Add screenshots: ![caption](images/bk-dashboard.png) -->
+
+## 2. TRI Email Marketing Analysis
+
+**Role:** Email Marketing Analyst
+
+Analyzed a nonprofit fundraising email campaign for the Trauma Resource Institute (TRI): benchmarked performance against industry standards and developed audience segmentation and optimization strategies to improve engagement and conversions.
+
+- **Focus metrics:** open rate, click-through rate, conversion rate
+- **Deliverable:** benchmark comparison, segmentation recommendations, optimization plan
+
+**Strategic takeaway.** Email performance should be evaluated beyond open rate. Segmenting donors by engagement and prior action creates a clearer path from message relevance to click and conversion behavior.
+
+[Full project on current site →](https://jeiiii0210.wixsite.com/my-site-1/general-8)
+
+## 3. SEO Strategy: Link Building vs. Social Sharing
+
+**Role:** SEO Research Analyst & Presenter
+
+Analyzed an 18-month SEO field experiment comparing link building and social sharing. Evaluated impact on organic traffic, domain authority, search rankings, and revenue, then translated the findings into recommendations for digital marketers.
+
+- A slide presentation of this project is available under [Marketing Analytics Projects](marketing-analytics.qmd#reveal-presentation).
+
+**My contribution.** I translated an academic field experiment into a decision-ready narrative: define the business question, distinguish short-term attention from durable search visibility, then recommend a measurement plan.
+
+[Full project on current site →](https://jeiiii0210.wixsite.com/my-site-1/general-8-1)

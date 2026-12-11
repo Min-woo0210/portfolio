@@ -1,0 +1,53 @@
+---
+title: "Portfolio Website Project Proposal"
+author: "Jungmin Woo"
+date: today
+toc: true
+---
+
+## Website structure
+
+1. **Home**: introduction, skills, contact
+2. **Digital Marketing Projects**: multiple projects (Barista's Kitchen, TRI email, SEO strategy)
+3. **Marketing Analytics Projects**: multiple projects (GA4 analysis, Sephora regression, Reveal.js presentation)
+4. **Resume**
+
+*The GA4 analysis and the Reveal.js presentation are listed as projects inside the Marketing Analytics tab, not as separate tabs.*
+
+---
+
+## Project A: GA4 Website Traffic Analysis
+
+| Item | Description |
+|---|---|
+| **Project title** | GA4 Website Traffic Analysis: Barista's Kitchen |
+| **Data and source** | GA4 property of the Barista's Kitchen website (export via Looker Studio / GA4 Data API); sessions, channels, devices, landing pages, key events |
+| **Managerial problem** | The owner invests in SEO, social media, and local partnerships but cannot tell which channels bring engaged visitors who take valuable actions |
+| **Target audience** | Restaurant owner / general manager |
+| **Research questions** | (1) Which channels drive sessions and engaged sessions? (2) How do engagement and conversion differ by channel and device? (3) Are there weekday/seasonal patterns? (4) Which landing pages lead to key actions? |
+| **Expected impact** | Reallocate time and budget to the highest-performing channels; time promotions to peak demand; improve underperforming landing pages |
+| **Methods** | Descriptive statistics, time-series plots, ANOVA / Kruskal–Wallis, chi-square, multiple regression, funnel analysis |
+
+## Project B: Sephora Product Popularity
+
+| Item | Description |
+|---|---|
+| **Project title** | Drivers of Product Popularity on Sephora |
+| **Data and source** | 8,000+ Sephora products (public product dataset); ratings, price tier, size, love counts |
+| **Managerial problem** | Which product attributes drive consumer demand and eWOM? |
+| **Target audience** | Brand / category managers |
+| **Research questions** | How do rating, price tier, and size relate to love counts? |
+| **Expected impact** | Guide pricing, sizing, and review-generation strategy |
+| **Methods** | OLS regression with heteroscedasticity-robust standard errors, diagnostics |
+
+## Project C: Reveal.js Presentation: SEO Link Building vs. Social Sharing
+
+| Item | Description |
+|---|---|
+| **Project title** | SEO Strategy: Link Building vs. Social Sharing |
+| **Data and source** | 18-month SEO field experiment (course case/data) |
+| **Managerial problem** | How should SEO budget be split between link building and social sharing? |
+| **Target audience** | CMO / digital marketing manager |
+| **Research questions** | Effect of each strategy on organic traffic, domain authority, rankings, and revenue |
+| **Expected impact** | Evidence-based SEO budget allocation |
+| **Methods** | Experimental comparison, difference-in-means / regression, effect-size interpretation |

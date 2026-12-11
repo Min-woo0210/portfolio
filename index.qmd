@@ -1,0 +1,96 @@
+---
+title: "Jungmin (Min) Woo"
+subtitle: "Product Planner · Digital Marketer · Marketing Analyst"
+page-layout: full
+toc: false
+description: "Digital marketing and marketing analytics portfolio for Jungmin (Min) Woo."
+---
+
+# Turning audience signals into business action
+
+<div class="hero-kicker">DIGITAL MARKETING · MARKETING ANALYTICS · GLOBAL OPERATIONS</div>
+
+## Hello, I’m Jungmin (Min) Woo 👋
+
+I am a data-driven **Product Planner and Marketer** with 5+ years of professional experience in production coordination and merchandising in the fashion industry. I am currently pursuing an **M.S. in Digital Marketing at Cal Poly Pomona** (expected Aug 2027), where I combine my supply-chain and demand-planning background with marketing analytics, SEO, email marketing, and GA4.
+
+Throughout my career I have managed end-to-end product lifecycles, bridging market trend analysis, global supply chain coordination, and demand planning to maximize business growth. Most recently, as Marketing Lead for a local brunch café, I built the website with SEO and GA4, led the rebrand, and grew the brand through organic short-form video.
+
+::: {.callout-tip}
+### My target role
+
+I am building toward **Marketing Analyst, Growth Marketing, and Digital Marketing Strategist** roles where creative execution and measurement work together. This portfolio is designed for hiring managers and marketing teams who want to see both the story behind a campaign and the evidence used to improve it.
+:::
+
+[View my resume](resume.qmd){.btn .btn-primary} [Explore my analytics](marketing-analytics.qmd){.btn .btn-outline-primary}
+
+## What you will find on this site
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-4}
+### 📣 Digital Marketing
+Campaign strategy, creator partnerships, email, SEO, and content growth.
+
+[Explore →](digital-marketing.qmd)
+:::
+::: {.g-col-12 .g-col-md-4}
+### 📊 Marketing Analytics
+GA4 reporting, regression modeling, KPI design, and recommendations.
+
+[Explore →](marketing-analytics.qmd)
+:::
+::: {.g-col-12 .g-col-md-4}
+### 🌐 Website Traffic Analytics
+An insight card showing how I turn traffic data into next actions.
+
+[Open the case study →](ga4-analysis.qmd)
+:::
+::: {.g-col-12 .g-col-md-4}
+### 🎤 Presentation
+A RevealJS presentation that communicates an SEO experiment to marketers.
+
+[View the slides →](presentation.qmd)
+:::
+::: {.g-col-12 .g-col-md-4}
+### 📄 Resume
+Experience, education, and skills.
+
+[View →](resume.qmd)
+:::
+:::
+
+## Skills snapshot
+
+| Area | Skills |
+|---|---|
+| Digital Marketing & Analytics | Brand & launch strategy, viral growth marketing, social analytics, KPI tracking, content analysis, data visualization, GA4, SEO |
+| Product Planning & Operations | Global SCM, PLM, vendor & production planning, logistics optimization, demand forecasting |
+| Tools | R / Quarto, Advanced Excel (VLOOKUP, PivotTables), GA4, Instagram Professional Dashboard |
+| Soft Skills | Proactive problem solving, cross-functional communication, agility, data-driven ownership |
+
+## Selected proof points
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-3 .metric-card}
+### 5.2M+
+Top organic video views
+:::
+::: {.g-col-12 .g-col-md-3 .metric-card}
+### 1.8M+
+Monthly social reach
+:::
+::: {.g-col-12 .g-col-md-3 .metric-card}
+### 6,000+
+Email subscribers analyzed
+:::
+::: {.g-col-12 .g-col-md-3 .metric-card}
+### 400K+
+Apparel units managed
+:::
+:::
+
+## Contact
+
+- ✉️ [jungminwoo@cpp.edu](mailto:jungminwoo@cpp.edu)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/min-woo-aa456b24a/)
+- 📷 [Instagram](https://www.instagram.com/ww_minmin)

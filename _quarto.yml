@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Jungmin (Min) Woo"
+  description: "Digital marketing and marketing analytics portfolio for Jungmin (Min) Woo."
+  navbar:
+    background: "#17212b"
+    foreground: "#f8fafc"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - href: marketing-analytics.qmd
+        text: Marketing Analytics
+      - href: ga4-analysis.qmd
+        text: Website Traffic Analytics
+      - href: presentation.qmd
+        text: Presentation
+      - href: resume.qmd
+        text: Resume
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/min-woo-aa456b24a/
+      - icon: instagram
+        href: https://www.instagram.com/ww_minmin
+      - icon: envelope
+        href: mailto:jungminwoo@cpp.edu
+  page-footer: "© 2026 Jungmin Woo · M.S. Digital Marketing, Cal Poly Pomona"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    code-fold: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    page-navigation: true

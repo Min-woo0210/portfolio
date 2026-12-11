@@ -1,0 +1,45 @@
+---
+title: "Resume"
+toc: false
+---
+
+[⬇ Download PDF Resume](https://93d19ff9-9182-4599-be80-ab5f8ab53ab8.filesusr.com/ugd/b43d6b_61412b7396f54f508de52721aeb052c4.pdf){.btn .btn-primary}
+
+## Summary
+
+Strategic Product Planner combining marketing insight with expertise in end-to-end product lifecycle and global SCM within fashion and CPG. Experienced in data-backed operations, WIP tracking, and vendor optimization, with growing expertise in digital marketing analytics (GA4, SEO).
+
+## Education
+
+**M.S. Digital Marketing**, California State Polytechnic University, Pomona. *Expected Aug 2027*
+
+**B.B.A.**, Myongji University, Seoul, South Korea. *Mar 2014 – Aug 2019*
+
+## Experience
+
+### Marketing Lead / Brand Development Consultant: Barista's Kitchen
+*Yorba Linda, CA · Oct 2025 – Jun 2026*
+
+- Designed and launched the official website with SEO best practices and GA4 integration.
+- Led visual rebranding: menus, promotional materials, digital assets.
+- Produced organic social content generating 5.2M, 1.5M, and 20K+ views on top videos; scaled reach to 1.8M+ monthly views.
+- Built partnerships with the Chamber of Commerce and local parent communities.
+- Used GA4 and engagement metrics to evaluate performance and guide decisions.
+
+### Team Lead / Production Specialist: IRIS / IK Wholesales Corp.
+*Los Angeles, CA · Mar 2021 – Present*
+
+- Managed the apparel production pipeline from Tech Pack analysis to final construction.
+- Directed fabric and trim sourcing; negotiated lead times and costs with international suppliers.
+- Ran a vendor operation of 300,000 pieces/month across 60+ POs; cleared a two-month shipping backlog and reached 100% shipping clearance in the first month.
+- Built Excel (VLOOKUP, PivotTable) tracking sheets, including a WIP tracker for 110+ fabric orders and a 40FT container (CBM) consolidation model.
+
+## Skills
+
+**Digital Marketing & Analytics:** GA4, SEO, KPI analysis, social analytics, content analysis, data visualization, R / Quarto
+
+**Product Planning & Operations:** SCM, PLM, demand forecasting, capacity planning, logistics optimization
+
+## Contact
+
+[jungminwoo@cpp.edu](mailto:jungminwoo@cpp.edu) · [LinkedIn](https://www.linkedin.com/in/min-woo-aa456b24a/)
